@@ -1,12 +1,34 @@
 # Online Versus Games
 
-Bachelor's degree project.
+Bachelor's degree project. A website to play small 1v1 games online, with accounts, friends, a chat and a shop.
 
 ## Contributors
 
 - MARTIAL Lucien
 - COEFFIC-QABALI Riwan
 - HIRTZ Flavien
+
+## Games
+
+### Disc War
+
+Throw the disc at the other player, and dash or use your shield to survive. The first to three points wins.
+
+![Disc War](images/disc-war.gif)
+
+### Tag War
+
+One player has to leave the room, the other has to catch them. Then the roles are swapped.
+
+![Tag War](images/tag-war.gif)
+
+## Website
+
+Players have an account with a profile and their game history. They can add friends, join a queue to play, talk after a game, and buy skins in the shop with the coins they win.
+
+<img src="images/queue.gif" height="185" alt="Queue"> <img src="images/chat.gif" height="185" alt="Chat">
+<img src="images/profile.gif" height="185" alt="Profile"> <img src="images/history.gif" height="185" alt="History">
+<img src="images/friends.gif" height="185" alt="Friends"> <img src="images/shop.gif" height="185" alt="Shop">
 
 ## Dev
 
