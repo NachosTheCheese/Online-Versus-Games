@@ -30,6 +30,13 @@ Players have an account with a profile and their game history. They can add frie
 <img src="images/profile.gif" height="185" alt="Profile"> <img src="images/history.gif" height="185" alt="History">
 <img src="images/friends.gif" height="185" alt="Friends"> <img src="images/shop.gif" height="185" alt="Shop">
 
+## Network
+
+- **Authoritative server**: the game runs on the server and players only send their inputs, to avoid cheating.
+- **Deterministic simulation**: the server and the client share the same game engine, with a fixed time step, so the same inputs give the same result.
+- **Client-side prediction**: in Disc War, the client plays your inputs directly, without waiting for the server.
+- **Reconciliation**: when the server state arrives, the client goes back to it, replays the inputs the server didn't have yet, and smooths the difference.
+
 ## Dev
 
 First install all the packages in the server and client.
